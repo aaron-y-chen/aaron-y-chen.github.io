@@ -13,3 +13,6 @@ defaultContentLanguage = 'zh-tw'
   weight = 2
   languageCode = 'en'
   languageName = 'English'
+
+[params.image]
+  optimise = true
