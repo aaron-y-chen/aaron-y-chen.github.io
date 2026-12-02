@@ -1,5 +1,5 @@
 ---
-title: "Becoming an Apache Airflow Committer"
+title: "From Zero to Apache Airflow Committer"
 date: "2026-12-01T18:00:00-08:00"
 draft: false
 featuredImage: "airflow_cover.png"
