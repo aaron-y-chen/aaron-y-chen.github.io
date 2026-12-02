@@ -1,5 +1,15 @@
 baseURL = 'https://aaron-y-chen.github.io/'
-languageCode = 'en-us'
 title = '✎ᝰ.'
 theme = 'DoIt'
 hasCJKLanguage = true
+defaultContentLanguage = 'zh-tw'
+
+[languages.zh-tw]
+  weight = 1
+  languageCode = 'zh-TW'
+  languageName = '繁體中文'
+
+[languages.en]
+  weight = 2
+  languageCode = 'en'
+  languageName = 'English'
